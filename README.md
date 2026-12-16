@@ -1,6 +1,6 @@
 # orders-api-itau
 
-A simple .NET 8 Orders API with PostgreSQL (Docker) and MediatR.
+A simple .NET 10 Orders API with PostgreSQL (Docker) and MediatR.
 
 ## Loom Video Walkthrough
 
@@ -35,7 +35,7 @@ tests/
 
 ## Prerequisites
 
-- [.NET 8 SDK](https://dotnet.microsoft.com/download/dotnet/8)
+- [.NET 10 SDK](https://dotnet.microsoft.com/download/dotnet/10)
 - [Docker](https://www.docker.com/get-started)
 
 ## Getting Started
